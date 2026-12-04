@@ -1,6 +1,6 @@
 {
   "schema": "cuervo-sync-catalog-v1",
-  "updatedAt": "2026-12-04T07:17:45Z",
+  "updatedAt": "2026-12-04T07:43:22Z",
   "clients": [
     {
       "slug": "cliente-test-001",
@@ -8,6 +8,13 @@
       "published": true,
       "path": "clientes/cliente-test-001/",
       "updatedAt": "2026-12-04T07:17:45Z"
+    },
+    {
+      "slug": "tech-blue-architect-ai",
+      "name": "TECH BLUE ARCHITECT AI",
+      "published": true,
+      "path": "clientes/tech-blue-architect-ai/",
+      "updatedAt": "2026-12-04T07:43:22Z"
     }
   ]
 }
