@@ -1,6 +1,6 @@
 {
   "schema": "cuervo-sync-catalog-v1",
-  "updatedAt": "2026-12-05T02:35:10Z",
+  "updatedAt": "2026-12-05T02:35:35Z",
   "clients": [
     {
       "slug": "architect-ai-premium-demo",
@@ -21,7 +21,7 @@
       "name": "LA PERRADA DE CHALO",
       "published": true,
       "path": "clientes/la-perrada-de-chalo/",
-      "updatedAt": "2026-12-05T02:35:10Z"
+      "updatedAt": "2026-12-05T02:35:35Z"
     },
     {
       "slug": "tech-blue-architect-ai",
