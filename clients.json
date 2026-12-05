@@ -1,7 +1,14 @@
 {
   "schema": "cuervo-sync-catalog-v1",
-  "updatedAt": "2026-12-04T07:53:04Z",
+  "updatedAt": "2026-12-05T01:12:05Z",
   "clients": [
+    {
+      "slug": "architect-ai-premium-demo",
+      "name": "ARCHITECT AI PREMIUM DEMO",
+      "published": true,
+      "path": "clientes/architect-ai-premium-demo/",
+      "updatedAt": "2026-12-05T01:12:05Z"
+    },
     {
       "slug": "cliente-test-001",
       "name": "CLIENTE TEST 001",
