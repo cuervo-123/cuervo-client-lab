@@ -1,6 +1,6 @@
 {
   "schema": "cuervo-sync-catalog-v1",
-  "updatedAt": "2026-12-07T23:38:47Z",
+  "updatedAt": "2026-12-18T22:47:12Z",
   "clients": [
     {
       "slug": "architect-ai-premium-demo",
@@ -36,6 +36,13 @@
       "published": true,
       "path": "clientes/morphis-v317-certification-test/",
       "updatedAt": "2026-12-07T23:38:47Z"
+    },
+    {
+      "slug": "morphis-v3181-premium-test",
+      "name": "MORPHIS V3.18.1 PREMIUM TEST",
+      "published": true,
+      "path": "clientes/morphis-v3181-premium-test/",
+      "updatedAt": "2026-12-18T22:47:12Z"
     },
     {
       "slug": "tech-blue-architect-ai",
