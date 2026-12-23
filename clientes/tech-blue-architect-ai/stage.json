@@ -2,7 +2,7 @@
   "format": "tech-blue-one-button-stage-v1",
   "id": "published-tech-blue-architect-ai",
   "name": "TECH BLUE ARCHITECT AI",
-  "updated": "2026-12-23T05:42:37Z",
+  "updated": "2026-12-23T05:45:49Z",
   "buttons": [
     {
       "id": "customer-tech-blue-architect-ai",
@@ -1869,15 +1869,15 @@
           }
         ],
         "scrollTheme": {
-          "background": "#070e23",
-          "surface": "#122044",
-          "ink": "#f0f7ff",
-          "muted": "#bdcde1",
-          "accent": "#3e9ff5",
-          "accent2": "#9ddcff",
-          "preset": "midnight",
-          "font": "sans",
-          "radius": 16
+          "background": "#f3f0e9",
+          "surface": "#fffdf8",
+          "ink": "#242a31",
+          "muted": "#525c64",
+          "accent": "#a67445",
+          "accent2": "#85542d",
+          "preset": "pearl",
+          "font": "editorial",
+          "radius": 24
         },
         "smartContact": {
           "phone": "",
