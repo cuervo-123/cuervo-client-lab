@@ -1,6 +1,6 @@
 {
   "schema": "cuervo-sync-catalog-v1",
-  "updatedAt": "2026-12-26T05:11:03Z",
+  "updatedAt": "2026-12-26T05:16:36Z",
   "clients": [
     {
       "slug": "architect-ai-premium-demo",
@@ -28,7 +28,7 @@
       "name": "LA PERRADA DE CHALO",
       "published": true,
       "path": "clientes/la-perrada-de-chalo/",
-      "updatedAt": "2026-12-24T06:47:42Z"
+      "updatedAt": "2026-12-26T05:16:36Z"
     },
     {
       "slug": "morphis",
